@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review Bright Future Foundation's measurable impact: 5240+ students empowered, 98% completion rate, and real success stories of change.">
+  <title>Our Impact | Bright Future Foundation</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Gradient stats card overrides for premium visual separation */
+    .stat-card-blue {
+      background: linear-gradient(135deg, #1E5BA8 0%, #2196F3 100%);
+      color: var(--white);
+    }
+    .stat-card-green {
+      background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+      color: var(--white);
+    }
+    .stat-card-orange {
+      background: linear-gradient(135deg, #E65100 0%, #FF9800 100%);
+      color: var(--white);
+    }
+    .stat-card-purple {
+      background: linear-gradient(135deg, #4A148C 0%, #9C27B0 100%);
+      color: var(--white);
+    }
+    .stat-card-teal {
+      background: linear-gradient(135deg, #004D40 0%, #009688 100%);
+      color: var(--white);
+    }
+    .stat-card-blue h3, .stat-card-green h3, .stat-card-orange h3, .stat-card-purple h3, .stat-card-teal h3 {
+      color: var(--white);
+    }
+    .stat-card-blue p, .stat-card-green p, .stat-card-orange p, .stat-card-purple p, .stat-card-teal p {
+      color: rgba(255,255,255,0.85);
+    }
+    .stat-card-blue .stat-icon-wrap, .stat-card-green .stat-icon-wrap, .stat-card-orange .stat-icon-wrap, .stat-card-purple .stat-icon-wrap, .stat-card-teal .stat-icon-wrap {
+      background-color: rgba(255, 255, 255, 0.2);
+      color: var(--white);
+    }
+
+    .success-stories-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    /* Interactive growth timeline navigation */
+    .timeline-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    .timeline-tab {
+      background-color: var(--white);
+      border: 1px solid var(--border-color);
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+      color: var(--secondary-color);
+    }
+    .timeline-tab:hover, .timeline-tab.active {
+      background-color: var(--primary-color);
+      color: var(--white);
+      border-color: transparent;
+      box-shadow: 0 4px 10px var(--shadow);
+    }
+    .timeline-detail-card {
+      background-color: var(--white);
+      border-radius: 12px;
+      padding: 40px;
+      box-shadow: 0 10px 30px var(--shadow);
+      border: 1px solid var(--border-color);
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      display: none;
+    }
+    .timeline-detail-card.active {
+      display: block;
+      animation: fadeIn 0.4s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 1024px) {
+      .success-stories-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 640px) {
+      .success-stories-grid {
+        grid-template-columns: 1fr;
+      }
+      .timeline-tabs {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global Header Nav -->
+  <header class="header-wrapper">
+    <div class="container header-container">
+      <div class="logo">
+        <a href="index.html" aria-label="Bright Future Foundation Home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18M12 15.5C11.58 15.5 11.18 15.42 10.8 15.27L9.3 18.27C9.11 18.65 8.7 18.9(8.27 18.9C7.57 18.9 7 18.33 7 17.63V15.77C5.8 14.86 5 13.53 5 12C5 11.23 5.2 10.5 5.56 9.87L3.77 8.9L12 13.39L20.23 8.9L18.44 9.87C18.8 10.5 19 11.23 19 12C19 13.53 18.2 14.86 17 15.77V17.63C17 18.33 16.43 18.9 15.73 18.9C15.3 18.9 14.89 18.65 14.7 18.27L13.2 15.27C12.82 15.42 12.42 15.5 12 15.5Z"/></svg>
+          <span>Bright Future</span>
+        </a>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="programs.html" class="nav-link">Programs</a></li>
+          <li><a href="impact.html" class="nav-link">Impact</a></li>
+          <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="donate.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Donate Now</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay" aria-hidden="true"></div>
+  <div class="mobile-nav-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <button class="close-btn" aria-label="Close Navigation Menu">&times;</button>
+    <div class="mobile-logo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18M12 15.5C11.58 15.5 11.18 15.42 10.8 15.27L9.3 18.27C9.11 18.65 8.7 18.9 8.27 18.9C7.57 18.9 7 18.33 7 17.63V15.77C5.8 14.86 5 13.53 5 12C5 11.23 5.2 10.5 5.56 9.87L3.77 8.9L12 13.39L20.23 8.9L18.44 9.87C18.8 10.5 19 11.23 19 12C19 13.53 18.2 14.86 17 15.77V17.63C17 18.33 16.43 18.9 15.73 18.9C15.3 18.9 14.89 18.65 14.7 18.27L13.2 15.27C12.82 15.42 12.42 15.5 12 15.5Z"/></svg>
+      <span>Bright Future</span>
+    </div>
+    <ul class="mobile-nav-menu">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li><a href="programs.html" class="mobile-nav-link">Programs</a></li>
+      <li><a href="impact.html" class="mobile-nav-link">Impact</a></li>
+      <li><a href="volunteer.html" class="mobile-nav-link">Volunteer</a></li>
+      <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+      <li><a href="testimonials.html" class="mobile-nav-link">Testimonials</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <a href="donate.html" class="btn btn-primary" style="margin-top: 15px;">Donate Now</a>
+  </div>
+
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <section class="page-header" aria-label="Page Header Banner">
+      <div class="container">
+        <h1>Our Impact</h1>
+        <p>Measurable change in students' lives</p>
+      </div>
+    </section>
+
+    <!-- Animated counters section -->
+    <section class="section" style="padding-bottom: 50px;" aria-label="Impact Metrics Counters">
+      <div class="container">
+        
+        <!-- Grid layout - 5 columns on desktop -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;" class="animate-slide-up">
+          
+          <!-- Stat 1 -->
+          <div class="stat-card stat-card-blue">
+            <div class="stat-icon-wrap" aria-hidden="true">
+              <!-- Students icon -->
+              <svg viewBox="0 0 24 24"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18Z"/></svg>
+            </div>
+            <h3 class="counter" data-target="5240">0</h3>
+            <p>Students Impacted</p>
+            <span style="font-size: 0.75rem; opacity: 0.8;">And counting...</span>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="stat-card stat-card-green">
+            <div class="stat-icon-wrap" aria-hidden="true">
+              <!-- Checkmark icon -->
+              <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            </div>
+            <h3 class="counter" data-target="98" data-suffix="%">0</h3>
+            <p>Completion Rate</p>
+            <span style="font-size: 0.75rem; opacity: 0.8;">Program success</span>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="stat-card stat-card-orange">
+            <div class="stat-icon-wrap" aria-hidden="true">
+              <!-- Money icon -->
+              <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+            </div>
+            <h3 class="counter" data-target="2.5" data-prefix="₹" data-suffix=" Cr+" data-decimals="1">0</h3>
+            <p>Value Delivered</p>
+            <span style="font-size: 0.75rem; opacity: 0.8;">Scholarships & training</span>
+          </div>
+
+          <!-- Stat 4 -->
+          <div class="stat-card stat-card-purple">
+            <div class="stat-icon-wrap" aria-hidden="true">
+              <!-- People icon -->
+              <svg viewBox="0 0 24 24"><path d="M16 17V19H2V17S2 13 9 13 16 17 16 17M12.5 7.5A3.5 3.5 0 1 0 9 11A3.5 3.5 0 0 0 12.5 7.5"/></svg>
+            </div>
+            <h3 class="counter" data-target="150" data-suffix="+">0</h3>
+            <p>Active Volunteers</p>
+            <span style="font-size: 0.75rem; opacity: 0.8;">Dedicated to the cause</span>
+          </div>
+
+          <!-- Stat 5 -->
+          <div class="stat-card stat-card-teal">
+            <div class="stat-icon-wrap" aria-hidden="true">
+              <!-- Handshake icon -->
+              <svg viewBox="0 0 24 24"><path d="M12,18A6,6 0 1,1 18,12A6,6 0 0,1 12,18M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 1,1 4,12A8,8 0 0,1 12,4"/></svg>
+            </div>
+            <h3 class="counter" data-target="42" data-suffix="+">0</h3>
+            <p>Partner Organizations</p>
+            <span style="font-size: 0.75rem; opacity: 0.8;">Collaborating for impact</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Success Stories Grid (6 detailed cards) -->
+    <section class="section section-alt" aria-label="Student Success Stories Catalog">
+      <div class="container">
+        
+        <div class="section-header animate-fade-in">
+          <h2>Success Stories</h2>
+          <p>Read about our student alumni who topped board exams, landed programming jobs, or won national competitions.</p>
+        </div>
+
+        <div class="success-stories-grid">
+          
+          <!-- Story 1 -->
+          <article class="story-card animate-slide-up" style="flex-direction: column; padding: 25px;">
+            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 15px;">
+              <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop" alt="Aarav Singh portrait" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover;">
+              <div>
+                <h3 style="font-size: 1.15rem; margin-bottom: 2px;">Aarav Singh</h3>
+                <div class="story-program" style="margin-bottom: 0;">Scholarship Program</div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;"><strong>Background:</strong> Rural Hyderabad</p>
+            <p class="story-text" style="font-style: italic; font-size: 0.9rem;">"BFF gave me more than education; it gave me hope."</p>
+            <div class="story-outcome" style="margin-top: auto;">Outcome: Scored 95% in board exams, now studying engineering.</div>
+          </article>
+
+          <!-- Story 2 -->
+          <article class="story-card animate-slide-up" style="flex-direction: column; padding: 25px; animation-delay: 0.05s;">
+            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 15px;">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop" alt="Priya Desai portrait" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover;">
+              <div>
+                <h3 style="font-size: 1.15rem; margin-bottom: 2px;">Priya Desai</h3>
+                <div class="story-program" style="margin-bottom: 0;">Digital Literacy</div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;"><strong>Background:</strong> Single parent household</p>
+            <p class="story-text" style="font-style: italic; font-size: 0.9rem;">"They believed in me when I didn't believe in myself."</p>
+            <div class="story-outcome" style="margin-top: auto;">Outcome: Got hired as Junior Developer, earning ₹3.5L annually.</div>
+          </article>
+
+          <!-- Story 3 -->
+          <article class="story-card animate-slide-up" style="flex-direction: column; padding: 25px; animation-delay: 0.1s;">
+            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 15px;">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop" alt="Mohit Sharma portrait" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover;">
+              <div>
+                <h3 style="font-size: 1.15rem; margin-bottom: 2px;">Mohit Sharma</h3>
+                <div class="story-program" style="margin-bottom: 0;">STEM Workshop</div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;"><strong>Background:</strong> First generation learner</p>
+            <p class="story-text" style="font-style: italic; font-size: 0.9rem;">"BFF opened doors I never knew existed."</p>
+            <div class="story-outcome" style="margin-top: auto;">Outcome: Won state robotics competition, pursuing AI studies.</div>
+          </article>
+
+          <!-- Story 4 -->
+          <article class="story-card animate-slide-up" style="flex-direction: column; padding: 25px; animation-delay: 0.15s;">
+            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 15px;">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop" alt="Ananya Reddy portrait" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover;">
+              <div>
+                <h3 style="font-size: 1.15rem; margin-bottom: 2px;">Ananya Reddy</h3>
+                <div class="story-program" style="margin-bottom: 0;">Mentorship Program</div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;"><strong>Background:</strong> Urban slum resident</p>
+            <p class="story-text" style="font-style: italic; font-size: 0.9rem;">"My mentor showed me what's possible."</p>
+            <div class="story-outcome" style="margin-top: auto;">Outcome: Interning at Microsoft, scholarship for masters.</div>
+          </article>
+
+          <!-- Story 5 -->
+          <article class="story-card animate-slide-up" style="flex-direction: column; padding: 25px; animation-delay: 0.2s;">
+            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 15px;">
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&h=100&fit=crop" alt="Vikram Kumar portrait" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover;">
+              <div>
+                <h3 style="font-size: 1.15rem; margin-bottom: 2px;">Vikram Kumar</h3>
+                <div class="story-program" style="margin-bottom: 0;">Vocational Training</div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;"><strong>Background:</strong> School dropout</p>
+            <p class="story-text" style="font-style: italic; font-size: 0.9rem;">"I found my passion and my purpose."</p>
+            <div class="story-outcome" style="margin-top: auto;">Outcome: Running successful tech repair business.</div>
+          </article>
+
+          <!-- Story 6 -->
+          <article class="story-card animate-slide-up" style="flex-direction: column; padding: 25px; animation-delay: 0.25s;">
+            <div style="display: flex; gap: 15px; align-items: center; margin-bottom: 15px;">
+              <img src="https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?w=100&h=100&fit=crop" alt="Diya Patel portrait" style="width: 70px; height: 70px; border-radius: 50%; object-fit: cover;">
+              <div>
+                <h3 style="font-size: 1.15rem; margin-bottom: 2px;">Diya Patel</h3>
+                <div class="story-program" style="margin-bottom: 0;">English Communication</div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;"><strong>Background:</strong> Village background</p>
+            <p class="story-text" style="font-style: italic; font-size: 0.9rem;">"Education empowered me to dream bigger."</p>
+            <div class="story-outcome" style="margin-top: auto;">Outcome: Managing customer relations at MNC firm.</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Year-by-Year Growth timeline -->
+    <section class="section animate-fade-in" aria-label="Historical Growth Milestones">
+      <div class="container">
+        
+        <div class="section-header">
+          <h2>Our Growth Timeline</h2>
+          <p>Click on each milestone year to inspect the details of our scaling and achievements.</p>
+        </div>
+
+        <!-- Timeline year-by-year selector tabs -->
+        <div class="timeline-tabs">
+          <button class="timeline-tab active" data-year="2019">2019</button>
+          <button class="timeline-tab" data-year="2020">2020</button>
+          <button class="timeline-tab" data-year="2021">2021</button>
+          <button class="timeline-tab" data-year="2022">2022</button>
+          <button class="timeline-tab" data-year="2023">2023</button>
+        </div>
+
+        <!-- Timeline Content card detail 2019 -->
+        <div class="timeline-detail-card active" id="detail-2019">
+          <h3 style="color: var(--primary-color);">2019: Program Launch</h3>
+          <p style="font-size: 1.35rem; font-weight: 700; margin-bottom: 10px;">100 Students Reached</p>
+          <p>Founded by Rajesh Kumar with the core vision of teaching basic literacy, math, and communicative skills to local school-going students in makeshift slum centers across Hyderabad suburb areas.</p>
+        </div>
+
+        <!-- Timeline Content card detail 2020 -->
+        <div class="timeline-detail-card" id="detail-2020">
+          <h3 style="color: var(--primary-color);">2020: Rapid Growth & Digital Pivot</h3>
+          <p style="font-size: 1.35rem; font-weight: 700; margin-bottom: 10px;">800 Students Reached</p>
+          <p>Faced with COVID lockdowns, our team distributed tablets and organized virtual workshops. This structural pivot scaled our coverage to 800+ active students online.</p>
+        </div>
+
+        <!-- Timeline Content card detail 2021 -->
+        <div class="timeline-detail-card" id="detail-2021">
+          <h3 style="color: var(--primary-color);">2021: Curriculum Expansion</h3>
+          <p style="font-size: 1.35rem; font-weight: 700; margin-bottom: 10px;">2,000 Students Reached</p>
+          <p>Successfully established 5 formal program pillars (STEM robotics modules, Digital computer labs, and corporate career guidance tracks) to support growing students.</p>
+        </div>
+
+        <!-- Timeline Content card detail 2022 -->
+        <div class="timeline-detail-card" id="detail-2022">
+          <h3 style="color: var(--primary-color);">2022: Scaling & Recognition</h3>
+          <p style="font-size: 1.35rem; font-weight: 700; margin-bottom: 10px;">3,500 Students Reached</p>
+          <p>Gained regional and international NGO trust network recognition. Successfully expanded operations to rural regions in neighboring districts and partner schools.</p>
+        </div>
+
+        <!-- Timeline Content card detail 2023 -->
+        <div class="timeline-detail-card" id="detail-2023">
+          <h3 style="color: var(--primary-color);">2023: Major Milestones Reached</h3>
+          <p style="font-size: 1.35rem; font-weight: 700; margin-bottom: 10px;">5,000+ Students Reached</p>
+          <p>Surpassed the 5,000 active impact threshold with 25 distinct running programs. Structured corporate alignment projects for direct job placement assistance.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-about">
+        <h3>About Us</h3>
+        <p>Bright Future Foundation is a registered educational trust empowering underprivileged youth through scholarship support, modern vocational skills training, and 1-on-1 industry mentorship.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com/brightfuture" class="footer-social-btn" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.95 14.22 5.95C15.31 5.95 16.45 6.15 16.45 6.15V8.62H15.19C13.94 8.62 13.55 9.4 13.55 10.19V12.06H16.34L15.89 14.96H13.55V21.96C18.34 21.21 22 17.06 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+          </a>
+          <a href="https://instagram.com/brightfuture" class="footer-social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 1,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/></svg>
+          </a>
+          <a href="https://linkedin.com/company/brightfuture" class="footer-social-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://twitter.com/brightfuture" class="footer-social-btn" aria-label="Twitter" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M22.46,6C21.69,6.35 20.86,6.58 20,6.69C20.88,6.16 21.56,5.32 21.88,4.31C21.05,4.81 20.13,5.16 19.16,5.36C18.37,4.5 17.26,4 16,4C13.65,4 11.73,5.92 11.73,8.29C11.73,8.63 11.77,8.96 11.84,9.27C8.28,9.09 5.11,7.38 3,4.79C2.63,5.42 2.42,6.16 2.42,6.94C2.42,8.43 3.17,9.75 4.33,10.5C3.62,10.5 2.96,10.3 2.38,10C2.38,10 2.38,10 2.38,10.03C2.38,12.11 3.86,13.85 5.82,14.24C5.46,14.34 5.08,14.39 4.69,14.39C4.42,14.39 4.15,14.36 3.89,14.31C4.43,16 6,17.26 7.89,17.29C6.43,18.45 4.58,19.13 2.58,19.13C2.23,19.13 1.9,19.11 1.57,19.07C3.47,20.29 5.72,21 8.13,21C16,21 20.33,14.46(20.33 8.79C20.33,8.6 20.33,8.42 20.32,8.23C21.16,7.63 21.88,6.87 22.46,6Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col footer-links">
+        <h3>Quick Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-links">
+        <h3>Get Involved</h3>
+        <ul class="footer-links-list">
+          <li><a href="volunteer.html">Volunteer with Us</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+          <li><a href="about.html#team">Become a Partner</a></li>
+          <li><a href="impact.html">Report Impact</a></li>
+          <li><a href="faq.html">FAQ Helpdesk</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-subscribe">
+        <h3>Contact</h3>
+        <ul class="footer-contact-info">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M11,8H13V13H11ZM11,15H13V17H11Z"/></svg>
+            <span>123 Education Street, Hyderabad, TS, India</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+            <span>+91-9876543210</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M20,4H4C2.89,4 2,4.89 2,6V18C2,19.1 2.89,20 4,20H20C21.1,20 22,19.1 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/></svg>
+            <span>contact@brightfuturefoundation.org</span>
+          </li>
+        </ul>
+        <h3 style="margin-top: 25px; margin-bottom: 15px; font-size: 1.05rem;">Newsletter Sign Up</h3>
+        <form class="footer-subscribe-form" novalidate>
+          <input type="email" class="footer-subscribe-input" placeholder="Your Email" aria-label="Enter email to subscribe to newsletter" required>
+          <button type="submit" class="btn btn-primary" style="padding: 10px; font-size: 0.9rem;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="container">
+      <div class="bottom-footer">
+        <p>&copy; 2026 Bright Future Foundation. All rights reserved.</p>
+        <div class="bottom-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/stats.js"></script>
+  
+  <!-- Growth Timeline Interactive Navigation -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tabs = document.querySelectorAll('.timeline-tab');
+      const cards = document.querySelectorAll('.timeline-detail-card');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+
+          const year = tab.dataset.year;
+          cards.forEach(card => {
+            if (card.id === `detail-${year}`) {
+              card.classList.add('active');
+            } else {
+              card.classList.remove('active');
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

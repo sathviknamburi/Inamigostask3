@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Bright Future Foundation's 6 educational programs: Scholarships, Digital Literacy, STEM Workshops, English Bootcamps, Vocational Training, and Mentorship.">
+  <title>Our Programs & Services | Bright Future Foundation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global Header Nav -->
+  <header class="header-wrapper">
+    <div class="container header-container">
+      <div class="logo">
+        <a href="index.html" aria-label="Bright Future Foundation Home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18M12 15.5C11.58 15.5 11.18 15.42 10.8 15.27L9.3 18.27C9.11 18.65 8.7 18.9 8.27 18.9C7.57 18.9 7 18.33 7 17.63V15.77C5.8 14.86 5 13.53 5 12C5 11.23 5.2 10.5 5.56 9.87L3.77 8.9L12 13.39L20.23 8.9L18.44 9.87C18.8 10.5 19 11.23 19 12C19 13.53 18.2 14.86 17 15.77V17.63C17 18.33 16.43 18.9 15.73 18.9C15.3 18.9 14.89 18.65 14.7 18.27L13.2 15.27C12.82 15.42 12.42 15.5 12 15.5Z"/></svg>
+          <span>Bright Future</span>
+        </a>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="programs.html" class="nav-link">Programs</a></li>
+          <li><a href="impact.html" class="nav-link">Impact</a></li>
+          <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="donate.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Donate Now</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay & Drawer -->
+  <div class="mobile-nav-overlay" aria-hidden="true"></div>
+  <div class="mobile-nav-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <button class="close-btn" aria-label="Close Navigation Menu">&times;</button>
+    <div class="mobile-logo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18M12 15.5C11.58 15.5 11.18 15.42 10.8 15.27L9.3 18.27C9.11 18.65 8.7 18.9 8.27 18.9C7.57 18.9 7 18.33 7 17.63V15.77C5.8 14.86 5 13.53 5 12C5 11.23 5.2 10.5 5.56 9.87L3.77 8.9L12 13.39L20.23 8.9L18.44 9.87C18.8 10.5 19 11.23 19 12C19 13.53 18.2 14.86 17 15.77V17.63C17 18.33 16.43 18.9 15.73 18.9C15.3 18.9 14.89 18.65 14.7 18.27L13.2 15.27C12.82 15.42 12.42 15.5 12 15.5Z"/></svg>
+      <span>Bright Future</span>
+    </div>
+    <ul class="mobile-nav-menu">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li><a href="programs.html" class="mobile-nav-link">Programs</a></li>
+      <li><a href="impact.html" class="mobile-nav-link">Impact</a></li>
+      <li><a href="volunteer.html" class="mobile-nav-link">Volunteer</a></li>
+      <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+      <li><a href="testimonials.html" class="mobile-nav-link">Testimonials</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <a href="donate.html" class="btn btn-primary" style="margin-top: 15px;">Donate Now</a>
+  </div>
+
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <section class="page-header" aria-label="Page Header Banner">
+      <div class="container">
+        <h1>Our Programs & Services</h1>
+        <p>Comprehensive solutions to transform lives through education</p>
+      </div>
+    </section>
+
+    <!-- Full Program Expandable Cards -->
+    <section class="section" aria-label="Detailed Programs Catalog">
+      <div class="container large-program-cards">
+
+        <!-- Program 1: Scholarship Program -->
+        <article class="large-program-card animate-slide-up">
+          <div class="large-program-header" role="button" aria-expanded="false" tabindex="0">
+            <div class="large-program-info">
+              <div class="program-icon-wrap" style="margin-bottom: 0;" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18Z"/></svg>
+              </div>
+              <div>
+                <h3>Scholarship Program</h3>
+                <div class="program-meta">
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,6A1,1 0 0,0 11,7V12.41L15.29,16.71L16.71,15.29L13,11.59V7A1,1 0 0,0 12,6Z"/></svg>
+                    Ongoing
+                  </span>
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,16 20,18.5V20H4V18.5C4,16 7.58,14 12,14Z"/></svg>
+                    Grades 6 - 12
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="large-program-toggle" aria-label="Expand program info">
+              <svg viewBox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"/></svg>
+            </div>
+          </div>
+          <div class="large-program-content">
+            <div class="large-program-inner">
+              <div>
+                <p>Our flagship scholarship setup bridges the financial gaps for hardworking, underprivileged kids, offering complete funding throughout their schooling years to limit dropouts.</p>
+                <h4 style="margin-bottom: 10px; font-size: 1.1rem;">Key Benefits Included:</h4>
+                <ul class="benefit-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Full school tuition coverage
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Curated books & materials
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Nutritional dietary kits
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Personality counseling
+                  </li>
+                </ul>
+              </div>
+              <div class="large-program-action">
+                <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 5px;">500+</div>
+                <p>Students Covered</p>
+                <a href="volunteer.html" class="btn btn-primary" style="width: 100%;">Apply Now</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Program 2: Digital Literacy Initiative -->
+        <article class="large-program-card animate-slide-up">
+          <div class="large-program-header" role="button" aria-expanded="false" tabindex="0">
+            <div class="large-program-info">
+              <div class="program-icon-wrap" style="margin-bottom: 0;" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M22,18H2V4H22M22,2H2A2,2 0 0,0 0,4V18A2,2 0 0,0 2,20H12V22H8V24H16V22H12V20H22A2,2 0 0,0 24,18V4A2,2 0 0,0 22,2Z"/></svg>
+              </div>
+              <div>
+                <h3>Digital Literacy Initiative</h3>
+                <div class="program-meta">
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,6A1,1 0 0,0 11,7V12.41L15.29,16.71L16.71,15.29L13,11.59V7A1,1 0 0,0 12,6Z"/></svg>
+                    6 Weeks
+                  </span>
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,16 20,18.5V20H4V18.5C4,16 7.58,14 12,14Z"/></svg>
+                    Students & Adults
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="large-program-toggle" aria-label="Expand program info">
+              <svg viewBox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"/></svg>
+            </div>
+          </div>
+          <div class="large-program-content">
+            <div class="large-program-inner">
+              <div>
+                <p>Designed to bridge the digital divide, teaching essential computer operations and office tools to make participants job-ready in a tech-driven economy.</p>
+                <h4 style="margin-bottom: 10px; font-size: 1.1rem;">Key Benefits Included:</h4>
+                <ul class="benefit-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Basic computer operations
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Internet search & safety
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    MS Office suite training
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Basic job-search skills
+                  </li>
+                </ul>
+              </div>
+              <div class="large-program-action">
+                <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 5px;">1,200+</div>
+                <p>Participants Trained</p>
+                <a href="volunteer.html" class="btn btn-primary" style="width: 100%;">Enroll Today</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Program 3: STEM Workshop Series -->
+        <article class="large-program-card animate-slide-up">
+          <div class="large-program-header" role="button" aria-expanded="false" tabindex="0">
+            <div class="large-program-info">
+              <div class="program-icon-wrap" style="margin-bottom: 0;" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12C20,14.08 19.2,15.97 17.9,17.4L16.47,15.97C17.43,14.88 18,13.5 18,12A6,6 0 0,0 6,12C6,13.5 6.57,14.88 7.53,15.97L6.1,17.4C4.8,15.97 4,14.08 4,12A8,8 0 0,1 12,4M12,8A4,4 0 0,0 8,12A4,4 0 0,0 12,16A4,4 0 0,0 16,12A4,4 0 0,0 12,8Z"/></svg>
+              </div>
+              <div>
+                <h3>STEM Workshop Series</h3>
+                <div class="program-meta">
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,6A1,1 0 0,0 11,7V12.41L15.29,16.71L16.71,15.29L13,11.59V7A1,1 0 0,0 12,6Z"/></svg>
+                    8 Weeks
+                  </span>
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,16 20,18.5V20H4V18.5C4,16 7.58,14 12,14Z"/></svg>
+                    Students 8 - 16 Years
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="large-program-toggle" aria-label="Expand program info">
+              <svg viewBox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"/></svg>
+            </div>
+          </div>
+          <div class="large-program-content">
+            <div class="large-program-inner">
+              <div>
+                <p>Fostering scientific curiosity through hands-on robotics kits, science models, and intro coding tracks. Helps children build crucial problem-solving mindsets.</p>
+                <h4 style="margin-bottom: 10px; font-size: 1.1rem;">Key Benefits Included:</h4>
+                <ul class="benefit-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Coding with Scratch/Python
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Basic robotics assembly
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Problem-solving tasks
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Career exploration labs
+                  </li>
+                </ul>
+              </div>
+              <div class="large-program-action">
+                <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 5px;">800+</div>
+                <p>Students Impacted</p>
+                <a href="volunteer.html" class="btn btn-primary" style="width: 100%;">Register Now</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Program 4: English Communication Bootcamp -->
+        <article class="large-program-card animate-slide-up">
+          <div class="large-program-header" role="button" aria-expanded="false" tabindex="0">
+            <div class="large-program-info">
+              <div class="program-icon-wrap" style="margin-bottom: 0;" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12C2,16.28 4.67,19.94 8.44,21.34L11,18.78C7.54,18.3 5,15.45 5,12A7,7 0 0,1 12,5A7,7 0 0,1 19,12C19,15.45 16.46,18.3 13,18.78L15.56,21.34C19.33,19.94 22,16.28 22,12A10,10 0 0,0 12,2M12,8A4,4 0 0,0 8,12A4,4 0 0,0 12,16A4,4 0 0,0 16,12A4,4 0 0,0 12,8Z"/></svg>
+              </div>
+              <div>
+                <h3>English Communication Bootcamp</h3>
+                <div class="program-meta">
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,6A1,1 0 0,0 11,7V12.41L15.29,16.71L16.71,15.29L13,11.59V7A1,1 0 0,0 12,6Z"/></svg>
+                    12 Weeks
+                  </span>
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,16 20,18.5V20H4V18.5C4,16 7.58,14 12,14Z"/></svg>
+                    Non-native Speakers
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="large-program-toggle" aria-label="Expand program info">
+              <svg viewBox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"/></svg>
+            </div>
+          </div>
+          <div class="large-program-content">
+            <div class="large-program-inner">
+              <div>
+                <p>Focusing on conversational fluency, presentation skills, and vocabulary expansion, making local students competitive in interview processes.</p>
+                <h4 style="margin-bottom: 10px; font-size: 1.1rem;">Key Benefits Included:</h4>
+                <ul class="benefit-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Conversational fluency
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Corporate vocab & grammar
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Mock interviews & prep
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Public speaking exercises
+                  </li>
+                </ul>
+              </div>
+              <div class="large-program-action">
+                <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 5px;">600+</div>
+                <p>Students Bootcampped</p>
+                <a href="volunteer.html" class="btn btn-primary" style="width: 100%;">Join Bootcamp</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Program 5: Vocational Training -->
+        <article class="large-program-card animate-slide-up">
+          <div class="large-program-header" role="button" aria-expanded="false" tabindex="0">
+            <div class="large-program-info">
+              <div class="program-icon-wrap" style="margin-bottom: 0;" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12,3A3,3 0 0,0 9,6C9,7.24 9.75,8.31 10.82,8.77C7.81,9.89 5.82,12.63 5.82,15.75H7.82C7.82,12.87 9.87,10.75 12.82,10.75C15.77,10.75 17.82,12.87 17.82,15.75H19.82C19.82,12.63 17.83,9.89 14.82,8.77C15.89,8.31 16.64,7.24 16.64,6A3,3 0 0,0 13.64,3H12M12.82,5H13.64A1,1 0 0,1 14.64,6A1,1 0 0,1 13.64,7H12.82V5M11.82,17.75H13.82V21H11.82V17.75Z"/></svg>
+              </div>
+              <div>
+                <h3>Vocational Training</h3>
+                <div class="program-meta">
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,6A1,1 0 0,0 11,7V12.41L15.29,16.71L16.71,15.29L13,11.59V7A1,1 0 0,0 12,6Z"/></svg>
+                    6 Months
+                  </span>
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,16 20,18.5V20H4V18.5C4,16 7.58,14 12,14Z"/></svg>
+                    High School Passouts
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="large-program-toggle" aria-label="Expand program info">
+              <svg viewBox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"/></svg>
+            </div>
+          </div>
+          <div class="large-program-content">
+            <div class="large-program-inner">
+              <div>
+                <p>Equipping high school dropouts or graduates with market-aligned job skills, including retail, basic electrical repair, customer service, and IT support services.</p>
+                <h4 style="margin-bottom: 10px; font-size: 1.1rem;">Key Benefits Included:</h4>
+                <ul class="benefit-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Industry-certified programs
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Hands-on practical training
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Direct job placement aid
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Paid internship connections
+                  </li>
+                </ul>
+              </div>
+              <div class="large-program-action">
+                <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 5px;">400+</div>
+                <p>Students Enrolled</p>
+                <a href="volunteer.html" class="btn btn-primary" style="width: 100%;">Explore Trades</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Program 6: Mentorship Program -->
+        <article class="large-program-card animate-slide-up">
+          <div class="large-program-header" role="button" aria-expanded="false" tabindex="0">
+            <div class="large-program-info">
+              <div class="program-icon-wrap" style="margin-bottom: 0;" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2a10,10 0 1,0 10,10A10,10 0 0,0 12,2M12,6A6,6 0 1,1 6,12A6,6 0 0,1 12,6M11,8H13V13H11V8M11,15H13V17H11V15Z" /></svg>
+              </div>
+              <div>
+                <h3>Mentorship Program</h3>
+                <div class="program-meta">
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,6A1,1 0 0,0 11,7V12.41L15.29,16.71L16.71,15.29L13,11.59V7A1,1 0 0,0 12,6Z"/></svg>
+                    6 Months - 1 Year
+                  </span>
+                  <span class="meta-item">
+                    <svg viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,16 20,18.5V20H4V18.5C4,16 7.58,14 12,14Z"/></svg>
+                    High Achievers
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="large-program-toggle" aria-label="Expand program info">
+              <svg viewBox="0 0 24 24"><path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z"/></svg>
+            </div>
+          </div>
+          <div class="large-program-content">
+            <div class="large-program-inner">
+              <div>
+                <p>Pairing selected students with working professionals from major IT and consulting organizations. Helps shape personality and build high-quality networks.</p>
+                <h4 style="margin-bottom: 10px; font-size: 1.1rem;">Key Benefits Included:</h4>
+                <ul class="benefit-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    1-on-1 career guidance sessions
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Direct professional guidance
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Career planning & goal mapping
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21,7L9,19L3.5,13.5L4.91,12.09L9,16.17L19.59,5.59L21,7Z"/></svg>
+                    Leadership skills bootcamps
+                  </li>
+                </ul>
+              </div>
+              <div class="large-program-action">
+                <div style="font-size: 1.5rem; font-weight: 700; color: var(--primary-color); margin-bottom: 5px;">300+</div>
+                <p>Active Mentees</p>
+                <a href="volunteer.html" class="btn btn-primary" style="width: 100%;">Get Mentored</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Why Choose Bright Future Section -->
+    <section class="section section-alt" aria-label="Why Choose Bright Future">
+      <div class="container">
+        
+        <div class="section-header animate-fade-in">
+          <h2>Why Choose Bright Future?</h2>
+          <p>What sets our educational programs apart and makes them impact-focused.</p>
+        </div>
+
+        <div class="values-grid">
+          
+          <!-- Feature 1 -->
+          <div class="value-card animate-slide-up" style="padding: 25px 15px;">
+            <div class="value-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,16 20,18.5V20H4V18.5C4,16 7.58,14 12,14Z"/></svg>
+            </div>
+            <h3>Expert Instructors</h3>
+            <p>Verified corporate professionals and certified academic tutors.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="value-card animate-slide-up" style="animation-delay: 0.05s; padding: 25px 15px;">
+            <div class="value-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12,20A8,8 0 1,1 20,12A8,8 0 0,1 12,20M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,6A1,1 0 0,0 11,7V12.41L15.29,16.71L16.71,15.29L13,11.59V7A1,1 0 0,0 12,6Z"/></svg>
+            </div>
+            <h3>Flexible Learning</h3>
+            <p>Classrooms running both in-person labs and online sessions.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="value-card animate-slide-up" style="animation-delay: 0.1s; padding: 25px 15px;">
+            <div class="value-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M10 16v-6h4v6h3V8.66l-5-3.81-5 3.81V16h3zm-8 2h20v2H2v-2zM12 2L2 9.7V18h2v-6h16v6h2V9.7L12 2z"/></svg>
+            </div>
+            <h3>Career Support</h3>
+            <p>Dedicated resume preparation and direct corporate tie-ups.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="value-card animate-slide-up" style="animation-delay: 0.15s; padding: 25px 15px;">
+            <div class="value-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 1,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 1,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 1,0 18,12A6,6 0 0,0 12,6M11,8H13V13H11V8M11,15H13V17H11V15Z"/></svg>
+            </div>
+            <h3>Certification</h3>
+            <p>Earn industry-recognized credits and certification papers.</p>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="value-card animate-slide-up" style="animation-delay: 0.2s; padding: 25px 15px;">
+            <div class="value-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16 17V19H2V17S2 13 9 13 16 17 16 17M12.5 7.5A3.5 3.5 0 1 0 9 11A3.5 3.5 0 0 0 12.5 7.5"/></svg>
+            </div>
+            <h3>Community</h3>
+            <p>Continuous alumni network connecting peers and guides.</p>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="value-card animate-slide-up" style="animation-delay: 0.25s; padding: 25px 15px;">
+            <div class="value-icon-wrap" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.2c-.07-2.01-1.3-3.61-3.5-4.13V3h-3v2.81c-2.31.5-4 1.88-4 4.09 0 2.51 2.05 3.76 5.3 4.55 2.45.6 3 1.35 3 2.3 0 1.25-1.19 1.95-3 1.95-2.05 0-2.85-.95-2.95-2.35H6.2c.1 2.46 1.7 4.13 4 4.63V21h3v-2.78c2.45-.45 4.12-1.85 4.12-4.12 0-2.91-2.07-3.61-5.52-4.2Z"/></svg>
+            </div>
+            <h3>100% Free</h3>
+            <p>Zero hidden charges. All curriculum assets and materials are free.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-about">
+        <h3>About Us</h3>
+        <p>Bright Future Foundation is a registered educational trust empowering underprivileged youth through scholarship support, modern vocational skills training, and 1-on-1 industry mentorship.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com/brightfuture" class="footer-social-btn" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.95 14.22 5.95C15.31 5.95 16.45 6.15 16.45 6.15V8.62H15.19C13.94 8.62 13.55 9.4 13.55 10.19V12.06H16.34L15.89 14.96H13.55V21.96C18.34 21.21 22 17.06 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+          </a>
+          <a href="https://instagram.com/brightfuture" class="footer-social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 1,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/></svg>
+          </a>
+          <a href="https://linkedin.com/company/brightfuture" class="footer-social-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://twitter.com/brightfuture" class="footer-social-btn" aria-label="Twitter" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M22.46,6C21.69,6.35 20.86,6.58 20,6.69C20.88,6.16 21.56,5.32 21.88,4.31C21.05,4.81 20.13,5.16 19.16,5.36C18.37,4.5 17.26,4 16,4C13.65,4 11.73,5.92 11.73,8.29C11.73,8.63 11.77,8.96 11.84,9.27C8.28,9.09 5.11,7.38 3,4.79C2.63,5.42 2.42,6.16 2.42,6.94C2.42,8.43 3.17,9.75 4.33,10.5C3.62,10.5 2.96,10.3 2.38,10C2.38,10 2.38,10 2.38,10.03C2.38,12.11 3.86,13.85 5.82,14.24C5.46,14.34 5.08,14.39 4.69,14.39C4.42,14.39 4.15,14.36 3.89,14.31C4.43,16 6,17.26 7.89,17.29C6.43,18.45 4.58,19.13 2.58,19.13C2.23,19.13 1.9,19.11 1.57,19.07C3.47,20.29 5.72,21 8.13,21C16,21 20.33,14.46 20.33,8.79C20.33,8.6 20.33,8.42 20.32,8.23C21.16,7.63 21.88,6.87 22.46,6Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col footer-links">
+        <h3>Quick Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-links">
+        <h3>Get Involved</h3>
+        <ul class="footer-links-list">
+          <li><a href="volunteer.html">Volunteer with Us</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+          <li><a href="about.html#team">Become a Partner</a></li>
+          <li><a href="impact.html">Report Impact</a></li>
+          <li><a href="faq.html">FAQ Helpdesk</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-subscribe">
+        <h3>Contact</h3>
+        <ul class="footer-contact-info">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M11,8H13V13H11ZM11,15H13V17H11Z"/></svg>
+            <span>123 Education Street, Hyderabad, TS, India</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+            <span>+91-9876543210</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M20,4H4C2.89,4 2,4.89 2,6V18C2,19.1 2.89,20 4,20H20C21.1,20 22,19.1 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/></svg>
+            <span>contact@brightfuturefoundation.org</span>
+          </li>
+        </ul>
+        <h3 style="margin-top: 25px; margin-bottom: 15px; font-size: 1.05rem;">Newsletter Sign Up</h3>
+        <form class="footer-subscribe-form" novalidate>
+          <input type="email" class="footer-subscribe-input" placeholder="Your Email" aria-label="Enter email to subscribe to newsletter" required>
+          <button type="submit" class="btn btn-primary" style="padding: 10px; font-size: 0.9rem;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="container">
+      <div class="bottom-footer">
+        <p>&copy; 2026 Bright Future Foundation. All rights reserved.</p>
+        <div class="bottom-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+  
+  <!-- Add accordion toggler inside script tags -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const headers = document.querySelectorAll('.large-program-header');
+      headers.forEach(header => {
+        // Toggle on click
+        header.addEventListener('click', () => {
+          const card = header.closest('.large-program-card');
+          card.classList.toggle('open');
+          
+          // Accessibility role toggling
+          const expanded = card.classList.contains('open');
+          header.setAttribute('aria-expanded', expanded);
+        });
+
+        // Keypress accessibility supporting Enter and Space key
+        header.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            header.click();
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

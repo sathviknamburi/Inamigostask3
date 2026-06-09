@@ -1,0 +1,11 @@
+# Robots.txt file for Bright Future Foundation
+# Built to support clean indexing
+
+User-agent: *
+Allow: /
+
+# Exclude sensitive links (like cookie consent or simulated administrative endpoints if any)
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://brightfuturefoundation.org/sitemap.xml

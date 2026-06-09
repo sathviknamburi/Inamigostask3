@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Take a visual journey through Bright Future Foundation's classroom sessions, student activities, volunteer events, and impact celebrations.">
+  <title>Visual Gallery | Bright Future Foundation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Global Header Nav -->
+  <header class="header-wrapper">
+    <div class="container header-container">
+      <div class="logo">
+        <a href="index.html" aria-label="Bright Future Foundation Home">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18M12 15.5C11.58 15.5 11.18 15.42 10.8 15.27L9.3 18.27C9.11 18.65 8.7 18.9 8.27 18.9C7.57 18.9 7 18.33 7 17.63V15.77C5.8 14.86 5 13.53 5 12C5 11.23 5.2 10.5 5.56 9.87L3.77 8.9L12 13.39L20.23 8.9L18.44 9.87C18.8 10.5 19 11.23 19 12C19 13.53 18.2 14.86 17 15.77V17.63C17 18.33 16.43 18.9 15.73 18.9C15.3 18.9 14.89 18.65 14.7 18.27L13.2 15.27C12.82 15.42 12.42 15.5 12 15.5Z"/></svg>
+          <span>Bright Future</span>
+        </a>
+      </div>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="programs.html" class="nav-link">Programs</a></li>
+          <li><a href="impact.html" class="nav-link">Impact</a></li>
+          <li><a href="volunteer.html" class="nav-link">Volunteer</a></li>
+          <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="donate.html" class="btn btn-primary" style="padding: 8px 20px; font-size: 0.9rem;">Donate Now</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-nav-overlay" aria-hidden="true"></div>
+  <div class="mobile-nav-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation Menu">
+    <button class="close-btn" aria-label="Close Navigation Menu">&times;</button>
+    <div class="mobile-logo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3M12 5.18L18.97 9L12 12.82L5.03 9L12 5.18M12 15.5C11.58 15.5 11.18 15.42 10.8 15.27L9.3 18.27C9.11 18.65 8.7 18.9 8.27 18.9C7.57 18.9 7 18.33 7 17.63V15.77C5.8 14.86 5 13.53 5 12C5 11.23 5.2 10.5 5.56 9.87L3.77 8.9L12 13.39L20.23 8.9L18.44 9.87C18.8 10.5 19 11.23 19 12C19 13.53 18.2 14.86 17 15.77V17.63C17 18.33 16.43 18.9 15.73 18.9C15.3 18.9 14.89 18.65 14.7 18.27L13.2 15.27C12.82 15.42 12.42 15.5 12 15.5Z"/></svg>
+      <span>Bright Future</span>
+    </div>
+    <ul class="mobile-nav-menu">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li><a href="programs.html" class="mobile-nav-link">Programs</a></li>
+      <li><a href="impact.html" class="mobile-nav-link">Impact</a></li>
+      <li><a href="volunteer.html" class="mobile-nav-link">Volunteer</a></li>
+      <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+      <li><a href="testimonials.html" class="mobile-nav-link">Testimonials</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <a href="donate.html" class="btn btn-primary" style="margin-top: 15px;">Donate Now</a>
+  </div>
+
+  <main id="main-content">
+
+    <!-- Page Header Banner -->
+    <section class="page-header" aria-label="Page Header Banner">
+      <div class="container">
+        <h1>Visual Journey</h1>
+        <p>Moments from our programs and events</p>
+      </div>
+    </section>
+
+    <!-- Gallery Navigation tabs & Masonry Layout -->
+    <section class="section" aria-label="Interactive Photo Gallery">
+      <div class="container">
+
+        <!-- Category Tab Buttons -->
+        <div class="gallery-tabs animate-fade-in">
+          <button class="gallery-tab active" data-filter="all">All</button>
+          <button class="gallery-tab" data-filter="classroom">Classroom Sessions</button>
+          <button class="gallery-tab" data-filter="activities">Student Activities</button>
+          <button class="gallery-tab" data-filter="volunteer">Volunteer Programs</button>
+          <button class="gallery-tab" data-filter="events">Community Events</button>
+          <button class="gallery-tab" data-filter="stories">Success Stories</button>
+        </div>
+
+        <!-- Masonry Grid: 16 Items -->
+        <div class="gallery-grid animate-slide-up">
+          
+          <!-- Img 1 -->
+          <div class="gallery-item" data-category="classroom" tabindex="0" aria-label="View image: Students engaged in STEM workshop">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&h=450&fit=crop" alt="Students building electronic models in science lab">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Students engaged in STEM workshop</div>
+              <div class="gallery-category">Classroom Sessions</div>
+            </div>
+          </div>
+
+          <!-- Img 2 -->
+          <div class="gallery-item" data-category="classroom" tabindex="0" aria-label="View image: Volunteer teaching coding basics">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=450&fit=crop" alt="Coding on laptops in digital lab class">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Volunteer teaching coding basics</div>
+              <div class="gallery-category">Classroom Sessions</div>
+            </div>
+          </div>
+
+          <!-- Img 3 -->
+          <div class="gallery-item" data-category="stories" tabindex="0" aria-label="View image: Annual scholarship distribution ceremony">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&h=450&fit=crop" alt="Students receiving academic certifications and certificates">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Annual scholarship distribution ceremony</div>
+              <div class="gallery-category">Success Stories</div>
+            </div>
+          </div>
+
+          <!-- Img 4 -->
+          <div class="gallery-item" data-category="classroom" tabindex="0" aria-label="View image: Digital literacy class in progress">
+            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600&h=450&fit=crop" alt="Classroom studying digital tools together">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Digital literacy class in progress</div>
+              <div class="gallery-category">Classroom Sessions</div>
+            </div>
+          </div>
+
+          <!-- Img 5 -->
+          <div class="gallery-item" data-category="stories" tabindex="0" aria-label="View image: Student success celebration">
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600&h=450&fit=crop" alt="Students celebrating academic achievements">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Student success celebration</div>
+              <div class="gallery-category">Success Stories</div>
+            </div>
+          </div>
+
+          <!-- Img 6 -->
+          <div class="gallery-item" data-category="events" tabindex="0" aria-label="View image: Community outreach event">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&h=450&fit=crop" alt="Outreach meet in community gathering space">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Community outreach event</div>
+              <div class="gallery-category">Community Events</div>
+            </div>
+          </div>
+
+          <!-- Img 7 -->
+          <div class="gallery-item" data-category="volunteer" tabindex="0" aria-label="View image: Mentorship program kickoff">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=450&fit=crop" alt="Mentors and students aligning in groups">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Mentorship program kickoff</div>
+              <div class="gallery-category">Volunteer Programs</div>
+            </div>
+          </div>
+
+          <!-- Img 8 -->
+          <div class="gallery-item" data-category="activities" tabindex="0" aria-label="View image: Vocational training in progress">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=450&fit=crop" alt="Hands-on workshop assembly operations">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Vocational training in progress</div>
+              <div class="gallery-category">Student Activities</div>
+            </div>
+          </div>
+
+          <!-- Img 9 -->
+          <div class="gallery-item" data-category="classroom" tabindex="0" aria-label="View image: Computer lab setup">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600&h=450&fit=crop" alt="Clean alignment of computers in modern lab room">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Computer lab setup</div>
+              <div class="gallery-category">Classroom Sessions</div>
+            </div>
+          </div>
+
+          <!-- Img 10 -->
+          <div class="gallery-item" data-category="events" tabindex="0" aria-label="View image: School partnership program">
+            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=600&h=450&fit=crop" alt="Teachers and trustees signing community agreement">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">School partnership program</div>
+              <div class="gallery-category">Community Events</div>
+            </div>
+          </div>
+
+          <!-- Img 11 -->
+          <div class="gallery-item" data-category="classroom" tabindex="0" aria-label="View image: Online learning session">
+            <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=600&h=450&fit=crop" alt="Children viewing screens and online classrooms">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Online learning session</div>
+              <div class="gallery-category">Classroom Sessions</div>
+            </div>
+          </div>
+
+          <!-- Img 12 -->
+          <div class="gallery-item" data-category="stories" tabindex="0" aria-label="View image: Awards and recognition ceremony">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=450&fit=crop" alt="Trustees presenting awards on stage">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Awards and recognition ceremony</div>
+              <div class="gallery-category">Success Stories</div>
+            </div>
+          </div>
+
+          <!-- Img 13 -->
+          <div class="gallery-item" data-category="activities" tabindex="0" aria-label="View image: Student project showcase">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=450&fit=crop" alt="Students explaining science chart presentation sheets">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Student project showcase</div>
+              <div class="gallery-category">Student Activities</div>
+            </div>
+          </div>
+
+          <!-- Img 14 -->
+          <div class="gallery-item" data-category="volunteer" tabindex="0" aria-label="View image: Team collaboration moment">
+            <img src="https://images.unsplash.com/photo-1556761175-b813f57a32f6?w=600&h=450&fit=crop" alt="Team meeting and coordination in modern space">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Team collaboration moment</div>
+              <div class="gallery-category">Volunteer Programs</div>
+            </div>
+          </div>
+
+          <!-- Img 15 -->
+          <div class="gallery-item" data-category="volunteer" tabindex="0" aria-label="View image: Event volunteer coordination">
+            <img src="https://images.unsplash.com/photo-1559223607-a43c990c692c?w=600&h=450&fit=crop" alt="Volunteers organizing chairs and logistics assets">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Event volunteer coordination</div>
+              <div class="gallery-category">Volunteer Programs</div>
+            </div>
+          </div>
+
+          <!-- Img 16 -->
+          <div class="gallery-item" data-category="stories" tabindex="0" aria-label="View image: Impact celebration with students">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&h=450&fit=crop" alt="Group selfie with smiling kids and mentors">
+            <div class="gallery-overlay">
+              <div class="gallery-caption">Impact celebration with students</div>
+              <div class="gallery-category">Success Stories</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Lightbox Popup Modal overlay -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox Viewer">
+      <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+      <div class="lightbox-container">
+        <button class="lightbox-nav lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <img src="" alt="" class="lightbox-img">
+        <button class="lightbox-nav lightbox-next" aria-label="Next Image">&#10095;</button>
+      </div>
+      <div class="lightbox-caption"></div>
+      <div class="lightbox-share-actions">
+        <button class="lightbox-share-btn lightbox-share-copy" aria-label="Copy share link">
+          <svg viewBox="0 0 24 24"><path d="M16 1H4C2.9 1 2 1.9 2 3V17H4V3H16V1M19 5H8C6.9 5 6 5.9 6 7V21C6 22.1 6.9 23 8 23H19C20.1 23 21 22.1 21 21V7C21 5.9 20.1 5 19 5M19 21H8V7H19V21Z"/></svg>
+          Copy Link
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-about">
+        <h3>About Us</h3>
+        <p>Bright Future Foundation is a registered educational trust empowering underprivileged youth through scholarship support, modern vocational skills training, and 1-on-1 industry mentorship.</p>
+        <div class="footer-socials">
+          <a href="https://facebook.com/brightfuture" class="footer-social-btn" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.95 14.22 5.95C15.31 5.95 16.45 6.15 16.45 6.15V8.62H15.19C13.94 8.62 13.55 9.4 13.55 10.19V12.06H16.34L15.89 14.96H13.55V21.96C18.34 21.21 22 17.06 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+          </a>
+          <a href="https://instagram.com/brightfuture" class="footer-social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 1,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z"/></svg>
+          </a>
+          <a href="https://linkedin.com/company/brightfuture" class="footer-social-btn" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+          </a>
+          <a href="https://twitter.com/brightfuture" class="footer-social-btn" aria-label="Twitter" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M22.46,6C21.69,6.35 20.86,6.58 20,6.69C20.88,6.16 21.56,5.32 21.88,4.31C21.05,4.81 20.13,5.16 19.16,5.36C18.37,4.5 17.26,4 16,4C13.65,4 11.73,5.92 11.73,8.29C11.73,8.63 11.77,8.96 11.84,9.27C8.28,9.09 5.11,7.38 3,4.79C2.63,5.42 2.42,6.16 2.42,6.94C2.42,8.43 3.17,9.75 4.33,10.5C3.62,10.5 2.96,10.3 2.38,10C2.38,10 2.38,10 2.38,10.03C2.38,12.11 3.86,13.85 5.82,14.24C5.46,14.34 5.08,14.39 4.69,14.39C4.42,14.39 4.15,14.36 3.89,14.31C4.43,16 6,17.26 7.89,17.29C6.43,18.45 4.58,19.13 2.58,19.13C2.23,19.13 1.9,19.11 1.57,19.07C3.47,20.29 5.72,21 8.13,21C16,21 20.33,14.46(20.33 8.79C20.33,8.6 20.33,8.42 20.32,8.23C21.16,7.63 21.88,6.87 22.46,6Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col footer-links">
+        <h3>Quick Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="impact.html">Impact</a></li>
+          <li><a href="volunteer.html">Volunteer</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-links">
+        <h3>Get Involved</h3>
+        <ul class="footer-links-list">
+          <li><a href="volunteer.html">Volunteer with Us</a></li>
+          <li><a href="donate.html">Donate Now</a></li>
+          <li><a href="about.html#team">Become a Partner</a></li>
+          <li><a href="impact.html">Report Impact</a></li>
+          <li><a href="faq.html">FAQ Helpdesk</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-subscribe">
+        <h3>Contact</h3>
+        <ul class="footer-contact-info">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M11,8H13V13H11ZM11,15H13V17H11Z"/></svg>
+            <span>123 Education Street, Hyderabad, TS, India</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+            <span>+91-9876543210</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M20,4H4C2.89,4 2,4.89 2,6V18C2,19.1 2.89,20 4,20H20C21.1,20 22,19.1 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/></svg>
+            <span>contact@brightfuturefoundation.org</span>
+          </li>
+        </ul>
+        <h3 style="margin-top: 25px; margin-bottom: 15px; font-size: 1.05rem;">Newsletter Sign Up</h3>
+        <form class="footer-subscribe-form" novalidate>
+          <input type="email" class="footer-subscribe-input" placeholder="Your Email" aria-label="Enter email to subscribe to newsletter" required>
+          <button type="submit" class="btn btn-primary" style="padding: 10px; font-size: 0.9rem;">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="container">
+      <div class="bottom-footer">
+        <p>&copy; 2026 Bright Future Foundation. All rights reserved.</p>
+        <div class="bottom-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="sitemap.xml">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to Top">
+    <svg viewBox="0 0 24 24"><path d="M7.41,15.41L12,10.83L16.59,15.41L18,14L12,8L6,14L7.41,15.41Z"/></svg>
+  </button>
+
+  <!-- Interactive scripts -->
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
